@@ -7,7 +7,7 @@ from mediapipe.tasks.python import vision
 
 data_directory = "data"               #paths to the video file
 video_path = "sample.mp4"
-frame_interval = 1                 # a natural number which indicates the time period(>1) of extracting frames
+frame_interval = 3                 # a natural number which indicates the time period(>1) of extracting frames
 frames_directory = "extracted_frames"     #seperate directory for extracted frames
 faces_directory = "detected_faces"
 MODEL_PATH = "models/blaze_face_short_range.tflite"                             #mediapipe model path
